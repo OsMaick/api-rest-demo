@@ -31,3 +31,9 @@ Ejemplo de producto: `{"sku":"A-100","name":"Teclado","category":"Periféricos",
 ```bash
 uv run pytest
 ```
+
+## Demo en GitHub Pages
+
+https://osmaick.github.io/api-rest-demo/
+
+La demo se ejecuta en el navegador. Los cambios se guardan localmente en ese navegador. El código del servidor se ejecuta siguiendo las instrucciones anteriores.
