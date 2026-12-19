@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Catalog API · Portafolio</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/catalog.js" defer></script></head>
+<body><header><div class="shell top"><a class="brand" href="/"><span class="mark" aria-hidden="true">{ }</span><span><strong>Catalog API</strong><small>Catálogo de productos</small></span></a><a class="link" href="/docs">Documentación API ↗</a></div></header>
+<main class="shell">
+<section class="hero"><div><span class="eyebrow">Python · FastAPI</span><h1>Catálogo de productos</h1><p>Gestiona referencias y consulta los datos de la API desde este panel.</p></div><div class="art" aria-hidden="true">{ }</div></section>
+<p id="message" role="status" aria-live="polite"></p>
+<section class="panel"><div class="heading"><div><span class="eyebrow">Catálogo</span><h2>Productos</h2></div><button id="new-product" type="button">Nuevo producto</button></div>
+<div class="scroll"><table><thead><tr><th>Nombre</th><th>SKU</th><th>Categoría</th><th>Precio</th><th>Stock</th><th>Acciones</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="pager"><button id="previous" type="button">Anterior</button><span id="page"></span><button id="next" type="button">Siguiente</button></div></section>
+<section class="panel" id="editor" hidden><span class="eyebrow">Edición</span><h2 id="form-title">Nuevo producto</h2>
+<form id="product-form"><label>Nombre<input name="name" required maxlength="120"></label><label>SKU<input name="sku" required maxlength="40"></label><label>Categoría<input name="category" required maxlength="80"></label><label>Precio (USD)<input name="price" type="number" min="0" step="0.01" required></label><label>Stock<input name="stock" type="number" min="0" step="1" required></label><div class="actions"><button>Guardar</button><button type="button" id="cancel" class="secondary">Cancelar</button></div></form></section>
+</main><footer class="shell">Catalog API · Proyecto de portafolio</footer></body></html>

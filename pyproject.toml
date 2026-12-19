@@ -1,0 +1,16 @@
+[project]
+name = "api-rest-demo"
+version = "1.0.0"
+description = "API de catálogo e inventario con FastAPI"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi[standard]>=0.115,<1",
+  "sqlalchemy>=2.0,<3",
+  "psycopg[binary]>=3.2,<4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "httpx>=0.27,<1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
